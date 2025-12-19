@@ -1,0 +1,9 @@
+const config = {
+    apiBaseUrl: process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:3000/api',
+    auth: {
+        loginUrl: '/auth/login',
+        logoutUrl: '/auth/logout',
+    },
+};
+
+export default config;
